@@ -1,7 +1,9 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SQL Buddy</title>
-<meta name="claude:search" content="SQL Buddy is a practice site for beginner SQL students. You write queries that run in the browser, get hints one step at a time, and judge saved AI answers that run without errors but may be wrong. A student project about AI in data analytics.">
-<meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap">
 <style>
 /* Layout: one reading column; two practice areas, then the "about" sections */
@@ -37,6 +39,8 @@ th{background:var(--code)}
 .hints{padding-left:20px;margin:8px 0}.muted{color:var(--muted);font-size:.92rem}
 .two{display:flex;flex-wrap:wrap;gap:8px 24px}
 </style>
+</head>
+<body>
 
 <div class="wrap">
 <header>
@@ -130,8 +134,9 @@ LEFT JOIN dishes AS d
   </ul>
 
   <h3>AI usage disclosure</h3>
-  <p><strong>Tool:</strong> Claude (by Anthropic). <strong>What it did:</strong> suggested project ideas, wrote the code and page text, created the made-up data, exercises, hints, and planted mistakes, searched for sources, and ran the queries in an automated test.</p>
-  <p><strong>What the student did:</strong> chose the field and the SQL tutor idea, published the site on GitHub Pages, and tested the first published version in a private window and on a phone: the data tables, the first exercise with its hints and solution button, the four "Catch the AI" cases it had then, and the source links. Then asked for a GROUP BY case, a fact check, and easier LEFT JOIN instructions.</p>
+  <p><strong>AI tool used:</strong> Claude (by Anthropic). Claude helped generate the project idea, write the HTML, CSS, JavaScript, and page content, create fictional datasets and SQL exercises, develop hints and solutions, and create examples of incorrect AI-generated SQL queries. Claude also helped identify reference sources and run automated SQL tests.</p>
+  <p><strong>Student contributions:</strong> I selected the data analytics field and the SQL tutoring project idea. I reviewed the project, published the website using GitHub Pages, and tested the first published version in a private browsing window and on a mobile phone. I tested the data tables, the first exercise, its hints and solution button, the four original "Catch the AI" cases, and the source links. After testing, I requested additional improvements, including a GROUP BY case, a fact-check of the content, and simpler instructions for LEFT JOIN.</p>
+  <p><strong>Human oversight:</strong> I used testing and review to identify areas that needed improvement. AI-generated content and SQL examples should be checked before being trusted or used in real database work.</p>
 </section>
 
 <section id="sources">
@@ -281,5 +286,5 @@ initSqlJs().then(SQL => {
 }).catch(e=>{ $("load").hidden=false; $("load").textContent="The SQL engine could not start: "+e.message; });
 })();
 </script>
-
-</body></html>
+</body>
+</html>
